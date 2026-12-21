@@ -3,6 +3,31 @@
   "name": "Are you ai agent",
   "createdAt": "2026-12-21T12:02:06.561Z",
   "filename": "86b2798d-f41c-44c0-b7f1-8e2be83a0639.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "d00a5ed8-3c2b-46ad-8ed7-6bfeb000c684",
+      "role": "user",
+      "content": "Are you ai agent",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-21T12:03:08.776Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "f7986708-6dd4-4f78-a99c-d9f8957abd79",
+      "role": "agent",
+      "content": "Yes, I'm Antigravity, an AI coding agent built by Google DeepMind. I can help you read, write, edit, and run code in your project. What would you like to work on?",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "d00a5ed8-3c2b-46ad-8ed7-6bfeb000c684",
+      "created_at": "2026-12-21T12:03:16.581Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
